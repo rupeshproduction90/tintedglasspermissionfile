@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Verification Portal - Ministry of Interior</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body {
+            background-color: #f3f4f6;
+            font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+        }
+        .gov-header {
+            background-color: #0b5d2a;
+            border-bottom: 4px solid #74a03c;
+        }
+        .hero-section {
+            background: linear-gradient(rgba(11, 93, 42, 0.9), rgba(11, 93, 42, 0.9)), url('https://www.transparenttextures.com/patterns/cubes.png');
+        }
+        .status-badge {
+            animation: pulse 2s infinite;
+        }
+        @keyframes pulse {
+            0% { opacity: 1; }
+            50% { opacity: 0.7; }
+            100% { opacity: 1; }
+        }
+        .print-only { display: none; }
+        @media print {
+            .no-print { display: none; }
+            .print-only { display: block; }
+            body { background: white; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Top Navigation Bar -->
+    <header class="gov-header no-print text-white">
+        <div class="container mx-auto px-4 py-3 flex justify-between items-center">
+            <div class="flex items-center space-x-3">
+                <svg class="w-12 h-12 fill-white" viewBox="0 0 200 200">
+                    <circle cx="100" cy="100" r="90" fill="none" stroke="white" stroke-width="4"/>
+                    <path d="M100 40 L110 80 L150 80 L120 105 L130 145 L100 120 L70 145 L80 105 L40 80 L90 80 Z" />
+                </svg>
+                <div>
+                    <h1 class="font-bold text-lg leading-tight">Government of Pakistan</h1>
+                    <p class="text-xs uppercase tracking-widest">Ministry of Interior</p>
+                </div>
+            </div>
+            <nav class="hidden md:flex space-x-6 text-sm font-medium">
+                <a href="#" class="hover:text-green-200">Home</a>
+                <a href="#" class="hover:text-green-200">E-Services</a>
+                <a href="#" class="border-b-2 border-white">Verification</a>
+                <a href="#" class="hover:text-green-200">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Page Content -->
+    <main class="container mx-auto px-4 py-8">
+        
+        <!-- Verification Header -->
+        <div class="bg-white rounded-lg shadow-md p-6 mb-8 border-l-8 border-green-600 flex flex-col md:flex-row justify-between items-center">
+            <div>
+                <h2 class="text-2xl font-bold text-gray-800">Permission Verification Result</h2>
+                <p class="text-gray-600">Reference No: <span class="font-mono font-bold text-green-700">MOI-V-1823-10-25</span></p>
+            </div>
+            <div class="mt-4 md:mt-0">
+                <span class="status-badge bg-green-100 text-green-800 text-sm font-bold px-5 py-2 rounded-full border border-green-300 flex items-center">
+                    <span class="w-3 h-3 bg-green-600 rounded-full mr-2"></span>
+                    VERIFIED / ACTIVE
+                </span>
+            </div>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+            
+            <!-- Details Column -->
+            <div class="lg:col-span-2 space-y-6">
+                <div class="bg-white rounded-lg shadow-md overflow-hidden">
+                    <div class="bg-gray-50 px-6 py-4 border-b">
+                        <h3 class="font-bold text-gray-700 uppercase tracking-wider text-sm">Personal & Permission Information</h3>
+                    </div>
+                    <div class="p-6">
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                            <div>
+                                <label class="text-xs text-gray-500 uppercase font-bold">Full Name</label>
+                                <p class="text-lg font-semibold text-gray-900">Basit Ali</p>
+                            </div>
+                            <div>
+                                <label class="text-xs text-gray-500 uppercase font-bold">Father's Name</label>
+                                <p class="text-lg font-semibold text-gray-900">Sanober Khan</p>
+                            </div>
+                            <div>
+                                <label class="text-xs text-gray-500 uppercase font-bold">CNIC Number</label>
+                                <p class="text-lg font-semibold text-gray-900">15702-0484009-9</p>
+                            </div>
+                            <div>
+                                <label class="text-xs text-gray-500 uppercase font-bold">Permission Type</label>
+                                <p class="text-lg font-semibold text-green-700">Tinted Glass Permission</p>
+                            </div>
+                            <div class="md:col-span-2">
+                                <label class="text-xs text-gray-500 uppercase font-bold">Residential Address</label>
+                                <p class="text-gray-900 italic">Daskor Payeen, Tehsil wari, District Dir Upper</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Validity Box -->
+                <div class="bg-white rounded-lg shadow-md p-6">
+                    <h3 class="font-bold text-gray-700 mb-4 border-b pb-2">Validity Periods</h3>
+                    <div class="flex flex-col md:flex-row justify-around items-center space-y-4 md:space-y-0 text-center">
+                        <div>
+                            <p class="text-xs text-gray-500 uppercase">Date of Issuance</p>
+                            <p class="text-xl font-bold text-gray-800">08 Oct, 2025</p>
+                        </div>
+                        <div class="hidden md:block h-12 w-px bg-gray-200"></div>
+                        <div>
+                            <p class="text-xs text-gray-500 uppercase text-red-500">Date of Expiry</p>
+                            <p class="text-xl font-bold text-red-600">08 Oct, 2029</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Official Notes -->
+                <div class="bg-blue-50 border border-blue-200 rounded-lg p-6">
+                    <h3 class="text-blue-800 font-bold mb-2 flex items-center">
+                        <svg class="w-5 h-5 mr-2" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M18 10a8 8 0 11-16 0 8 8 0 0116 0zm-7-4a1 1 0 11-2 0 1 1 0 012 0zM9 9a1 1 0 000 2v3a1 1 0 001 1h1a1 1 0 100-2v-3a1 1 0 00-1-1H9z" clip-rule="evenodd"></path></svg>
+                        Officer's Remarks
+                    </h3>
+                    <p class="text-blue-900 text-sm leading-relaxed italic">
+                        The Ministry of Interior has no objection to the use of tinted glasses for the applicant. Mr. Basit Ali is granted this permission under security protocol due to social threats. This verification is valid for all vehicles operated by the holder across Pakistan.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Sidebar/Actions Column -->
+            <div class="space-y-6">
+                <!-- QR Code Block -->
+                <div class="bg-white rounded-lg shadow-md p-6 text-center">
+                    <p class="text-sm font-bold text-gray-700 mb-4">Digital Verification QR</p>
+                    <div class="inline-block p-2 bg-white border-2 border-gray-100 rounded-lg mb-4">
+                        <img src="https://api.qrserver.com/v1/create-qr-code/?size=150x150&data=VERIFIED-MOI-BASIT-ALI-15702-0484009-9" alt="QR Code" class="w-32 h-32 mx-auto">
+                    </div>
+                    <p class="text-xs text-gray-500">Scan this code to verify the authenticity of this permit through our mobile app.</p>
+                </div>
+
+                <!-- Actions -->
+                <div class="flex flex-col space-y-3 no-print">
+                    <button onclick="window.print()" class="w-full bg-green-700 hover:bg-green-800 text-white font-bold py-3 rounded-lg shadow flex justify-center items-center transition">
+                        <svg class="w-5 h-5 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 17h2a2 2 0 002-2v-4a2 2 0 00-2-2H5a2 2 0 00-2 2v4a2 2 0 002 2h2m2 4h6a2 2 0 002-2v-4a2 2 0 00-2-2H9a2 2 0 00-2 2v4a2 2 0 002 2zm8-12V5a2 2 0 00-2-2H9a2 2 0 00-2 2v4h10z"></path></svg>
+                        Download PDF Certificate
+                    </button>
+                    <button class="w-full bg-white border border-gray-300 hover:bg-gray-50 text-gray-700 font-bold py-3 rounded-lg shadow transition">
+                        Share Verification Link
+                    </button>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-white border-t mt-12 py-8 no-print">
+        <div class="container mx-auto px-4 text-center">
+            <p class="text-gray-600 text-sm mb-2">© 2026 Ministry of Interior, Government of Pakistan.</p>
+            <div class="flex justify-center space-x-4 text-xs text-gray-400 font-medium">
+                <a href="#">Privacy Policy</a>
+                <span>|</span>
+                <a href="#">Terms of Use</a>
+                <span>|</span>
+                <a href="#">Help Desk</a>
+            </div>
+            <p class="text-[10px] text-gray-400 mt-4 italic uppercase">R-Block, Pak Secretariat, Islamabad, Pakistan</p>
+        </div>
+    </footer>
+
+</body>
+</html>
+
